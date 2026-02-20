@@ -24,3 +24,4 @@ os.makedirs('models', exist_ok=True)
 with open('models/logistic_model.pkl', 'wb') as f:
     pickle.dump(model, f)
 print("Model training and saving complete!")
+# update
